@@ -1,0 +1,13 @@
+{
+  "projects": {
+    "default": "acmecourier-33a13",
+    "prod": "acmevoice-pharma",
+    "deployment1": "acmevoice-eth",
+    "first deployment": "acmevoice-arab",
+    "initial": "acmevoice-debtcollect",
+    " ": "comm-acmevoice",
+    "build/web": "acmecourier-33a13"
+  },
+  "targets": {},
+  "etags": {}
+}
